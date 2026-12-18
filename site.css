@@ -16,7 +16,7 @@ header{background:#020a17;border-bottom:1px solid var(--edge)}
 nav{gap:42px}nav,footer{font-size:15px;color:#c2d6e5}
 .status{border:1px solid #86e6ff45;border-radius:30px;padding:10px 19px;font-size:14px;font-weight:600;gap:11px}
 i{width:7px;height:7px;border-radius:100%;background:#6af9db;box-shadow:0 0 12px #41ebd1}
-.hero{display:grid;align-items:center;min-height:clamp(600px,46vw,830px);background:linear-gradient(transparent 77%,var(--night)),url(trail.png) 68% center/cover no-repeat}
+.hero{display:grid;align-items:center;min-height:clamp(600px,46vw,830px);background:linear-gradient(transparent 77%,var(--night)),url(trail.png?v=orbit3) 68% center/cover no-repeat}
 .hero .wrap{padding:62px 0 95px}
 .label,small{font:600 12px/1.4 Bahnschrift,"Segoe UI",sans-serif;letter-spacing:.18em;color:var(--ice)}
 .label{gap:13px}.label:before{content:"";width:31px;height:2px;background:currentColor;box-shadow:0 0 12px #81edff55}
@@ -75,7 +75,7 @@ nav{gap:22px}.split{grid-template-columns:36% 1fr}
 }
 @media(max-width:740px){
 body{font-size:16px}.row{height:66px}.brand{font-size:21px;gap:8px}.brand img{width:34px;height:34px}.status{font-size:13px;padding:8px 14px}nav{display:none}
-.hero{display:block;min-height:0;background:linear-gradient(#020a17 0%,#020a17 33%,transparent 58%,transparent 89%,var(--night)),url(trail.png) 85% bottom/auto 62% no-repeat}
+.hero{display:block;min-height:0;background:linear-gradient(#020a17 0%,#020a17 33%,transparent 58%,transparent 89%,var(--night)),url(trail.png?v=orbit3) 85% bottom/auto 62% no-repeat}
 .hero .wrap{padding:42px 0 clamp(315px,73vw,410px)}
 .label{font-size:11px}h1{font-size:clamp(51px,13.8vw,76px);margin:19px 0 16px}.hero p{max-width:390px;font-size:17px}
 .cta{margin-top:22px;padding:12px 20px;font-size:15px}
@@ -98,12 +98,12 @@ h3{font-size:24px}summary{font-size:19px}small{font-size:10px}
  .hero{background-position:center,79% bottom;background-size:cover,auto 56%}
 }
 @media(min-width:741px) and (max-width:1050px){
- .hero{background-image:linear-gradient(transparent 77%,var(--night)),linear-gradient(90deg,#020a17a1,transparent 71%),url(trail.png)}
+ .hero{background-image:linear-gradient(transparent 77%,var(--night)),linear-gradient(90deg,#020a17a1,transparent 71%),url(trail.png?v=orbit3)}
 }
 
 @media(max-width:740px){
  .description{grid-column:auto;width:100%;text-align:center}
- .hero{background-image:linear-gradient(#020a17 44%, transparent 58%, transparent 89%,var(--night)),url(trail.png)}
+ .hero{background-image:linear-gradient(#020a17 44%, transparent 58%, transparent 89%,var(--night)),url(trail.png?v=orbit3)}
 }
 article{display:block}article>span,summary span{color:var(--ice);font-size:12px;letter-spacing:.1em}article h3{margin-top:10px}details a{color:var(--ice)}/* Phone exhibit */
 .hero,.preview{position:relative;isolation:isolate}
@@ -205,7 +205,12 @@ article .cta{font-size:15px;margin-top:24px}
 .rig.closer{scale:1.085}
 #zoom{backface-visibility:hidden}
 .case{transform:translateZ(-15px) rotateY(180deg);background:linear-gradient(140deg,#496079,#091423 55%,#254364);border:2px solid #91b8d4;backface-visibility:hidden}
-.case:before{content:'';position:absolute;left:8%;top:4%;width:23%;height:22%;border-radius:24px;background:radial-gradient(circle,#436891 4%,#030816 18%,#476075 21%,#0a1220 25%) center/100% 50%;box-shadow:0 1px 4px #99cddd}
+.case:before{
+ content:'';position:absolute;left:8%;top:4%;width:25%;aspect-ratio:1;
+ border-radius:24%;border:1px solid #9cb7d1;
+ background:radial-gradient(circle at 41% 38%,#c0dcf5 0 3%,transparent 5%),radial-gradient(circle,#17344d 0 14%,#050d20 26%,#536e86 30%,#111b2b 36%,transparent 38%),linear-gradient(145deg,#24384d,#0b1628);
+ background-repeat:no-repeat;box-shadow:0 2px 5px #02071380;
+}
 .case:after{content:'PATH';position:absolute;top:48%;width:100%;text-align:center;letter-spacing:.22em;color:#a3cee5}
 #zoom #bubble{display:none;inset:9% 5% auto;width:auto;height:auto;background:#071428f5;border:1px solid #71e6ff88;border-radius:14px;font-size:13px;text-align:left;padding:12px;box-shadow:0 6px 22px #010512}
 #zoom.notify #bubble{display:block}
@@ -215,4 +220,4 @@ article .cta{font-size:15px;margin-top:24px}
 #notice[hidden],#notice.inline-only{display:none}
 @media(prefers-reduced-motion:no-preference){#notice,#zoom.notify #bubble{animation:rise .32s ease-out}}
 @media(max-width:740px){.hero{background-position:center,76% bottom}}
-@media(min-width:741px){.hero{background-image:linear-gradient(transparent 75%,var(--night)),linear-gradient(90deg,#030617 5%,#030617bc 32%,transparent 58%),url(trail.png)}}
+@media(min-width:741px){.hero{background-image:linear-gradient(transparent 75%,var(--night)),linear-gradient(90deg,#030617 5%,#030617bc 32%,transparent 58%),url(trail.png?v=orbit3)}}
