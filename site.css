@@ -221,3 +221,41 @@ article .cta{font-size:15px;margin-top:24px}
 @media(prefers-reduced-motion:no-preference){#notice,#zoom.notify #bubble{animation:rise .32s ease-out}}
 @media(max-width:740px){.hero{background-position:center,76% bottom}}
 @media(min-width:741px){.hero{background-image:linear-gradient(transparent 75%,var(--night)),linear-gradient(90deg,#030617 5%,#030617bc 32%,transparent 58%),url(trail.png?v=orbit3)}}
+
+
+/* Compact, aligned edition cards and a feathered phone exhibit. */
+.purchase{display:grid;grid-template-columns:1fr minmax(200px,280px);gap:28px;align-items:start;margin-top:18px}
+.purchase-action{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.purchase-action .cta{margin:0}
+.purchase-action p{font-size:14px;line-height:1.55}
+.edition-heading{font-size:19px;letter-spacing:-.015em;margin:34px 0 16px}
+.platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0;padding:0;align-items:stretch}
+.platforms article{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;padding:24px;margin:0}
+.platforms article>span{font-size:11px;letter-spacing:.09em}
+.platforms article h3{font-size:clamp(23px,2.1vw,28px);margin:10px 0 12px}
+.platforms article p{font-size:15px;line-height:1.6}
+.edition-action{display:flex;flex-direction:column;gap:12px;align-items:stretch;margin-top:auto;padding-top:22px}
+.platforms .cta{margin:0;min-height:50px;justify-content:space-between;gap:10px;padding:12px 15px;font-size:14px;line-height:1.35;box-shadow:none}
+.platforms .cta b{flex:none}
+.platforms small{margin:0;font-size:11px;letter-spacing:.055em;line-height:1.4;color:#a3bfd0}
+.compatibility{display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid var(--edge);border-radius:16px;margin-top:18px;padding:22px 24px;background:#081725}
+.compatibility h3{font-size:19px;letter-spacing:-.02em;margin:0 0 8px}
+.compatibility p{max-width:75ch;font-size:14px;line-height:1.65}
+.compatibility .repo-link{color:var(--ice);font-size:14px;font-weight:600;flex:none;max-width:200px}
+.preview{background:none;overflow:visible}
+.preview:before{inset:0;background:radial-gradient(circle closest-side,color-mix(in srgb,var(--tint) 17%,transparent) 0%,color-mix(in srgb,var(--tint) 7%,transparent) 58%,transparent 100%);mask-image:none;opacity:1}
+.preview:after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(#97eeff0d 1px,transparent 1px),linear-gradient(90deg,#97eeff0d 1px,transparent 1px);background-size:38px 38px;mask-image:radial-gradient(circle closest-side,#000 35%,transparent 100%)}
+.preview canvas{mask-image:radial-gradient(circle closest-side,#000 45%,transparent 100%)}
+@media(max-width:960px){
+ .platforms{grid-template-columns:1fr;gap:14px}
+ .platforms article{padding:22px}
+ .platforms .cta{max-width:350px}
+ .compatibility{align-items:flex-start}
+}
+@media(max-width:740px){
+ .purchase{grid-template-columns:1fr;gap:20px}
+ .edition-heading{margin-top:28px;font-size:17px}
+ .compatibility{flex-direction:column;gap:12px;padding:20px}
+ .compatibility .repo-link{max-width:none}
+ .platforms .cta{max-width:none}
+}

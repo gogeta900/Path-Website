@@ -6,7 +6,7 @@
 
 <title>Path — Training and recovery</title>
 <link rel="icon" href="icon.webp">
-<link rel="stylesheet" href="site.css?v=orbit3">
+<link rel="stylesheet" href="site.css?v=layout4">
 </head>
 <body id="home">
 <header><div class="wrap row">
@@ -41,14 +41,15 @@
 <p class="note">Drag to rotate · Tap to enlarge<br><small>Android 0.4.3 · Sample profile</small></p></section>
 <section class="access" id="availability"><div class="wrap">
 <div class="label">GET PATH</div><h2>One purchase. Three editions.</h2>
-<p><strong>$5 one-time purchase.</strong> No subscription. Your personal license activates Windows, Android and Path Web Beta. Windows and Android have offline access after activation; Path Web requires internet to reopen.</p>
-<a class="cta" href="https://coolkidrashan.gumroad.com/l/mwxxev">Get Path · $5 <b>↗</b></a>
-<p>After checkout, use the license key in your Gumroad receipt or library. Already have a license? Choose your edition below.</p>
+<div class="purchase"><div><p><strong>$5 one-time purchase.</strong> No subscription. One license activates all three editions.</p><p>Windows and Android work offline after activation. Path Web requires internet to reopen.</p></div><div class="purchase-action"><a class="cta" href="https://coolkidrashan.gumroad.com/l/mwxxev">Get Path · $5 <b>↗</b></a><p>Use the license key in your Gumroad receipt or library.</p></div></div>
+<h3 class="edition-heading">Already have a license? Choose your edition.</h3>
 <div class="platforms">
-<article><span>EARLY ACCESS · WINDOWS X64</span><h3>Windows 8.1.2</h3><p>Extract the complete ZIP, open Path.exe and activate. Includes the desktop Particle Engine and mini-games. New standalone installation only; existing Windows users should back up before updating.</p><p data-path-windows-update="8.1.4">Compatible installations with renewed publisher trust can enable beta updates in Path Updater to receive Windows 8.1.4. Commercial Windows update for renewed-trust installations with package signature verified on versions 8.1.1, 8.1.2, 8.1.3. Legacy signing-key installations are excluded; a trusted migration is not currently available.</p><a class="cta" href="https://github.com/gogeta900/Path-Distribution/releases/download/windows-v8.1.2/Path-8.1.2-Commercial-Windows-x64.zip">Download Windows <b>↓</b></a><small>License required · Standalone ZIP</small></article>
-<article><span>EARLY ACCESS · ANDROID</span><h3>Android 0.4.5</h3><p>Download the signed APK and install it on your Android device. Activate with the same license key. Regular portable backups are recommended.</p><a class="cta" href="https://github.com/gogeta900/Path-Distribution/releases/download/mobile-v0.4.5/Path-Mobile-0.4.5.apk">Download Android <b>↓</b></a><small>License required · Signed APK</small></article>
-<article><span>EARLY ACCESS · WEB BROWSER</span><h3>Path Web Beta</h3><p>Open in your browser and activate with the same Gumroad key. Tested on desktop Chrome; iPhone Safari compatibility is pending. Records stay in this browser only; export regular backups. Internet is required to reopen.</p><a class="cta" href="https://path-iphone-preview-a49c1037.path-distribution.workers.dev/">Open Path Web <b>↗</b></a><small>License required · No download</small></article>
-</div></div></section>
+<article><span>EARLY ACCESS · WINDOWS X64</span><h3 data-windows-latest>Windows 8.1.4</h3><p>Latest cumulative update. Includes the desktop Particle Engine and mini-games. For new installs, extract the 8.1.2 standalone ZIP, open Path.exe and activate.</p><div class="edition-action"><a class="cta" href="https://github.com/gogeta900/Path-Distribution/releases/download/windows-v8.1.2/Path-8.1.2-Commercial-Windows-x64.zip">Download Windows 8.1.2 <b>↓</b></a><small>License required · Standalone ZIP</small></div></article>
+<article><span>EARLY ACCESS · ANDROID</span><h3>Android 0.4.5</h3><p>Install the signed APK on your Android device and activate with the same license key. Export regular portable backups.</p><div class="edition-action"><a class="cta" href="https://github.com/gogeta900/Path-Distribution/releases/download/mobile-v0.4.5/Path-Mobile-0.4.5.apk">Download Android <b>↓</b></a><small>License required · Signed APK</small></div></article>
+<article><span>EARLY ACCESS · WEB BROWSER</span><h3>Path Web Beta</h3><p>Use Path in your browser with the same license. Tested on desktop Chrome; iPhone Safari testing is pending. Records stay in this browser; export backups.</p><div class="edition-action"><a class="cta" href="https://path-iphone-preview-a49c1037.path-distribution.workers.dev/">Open Path Web <b>↗</b></a><small>License required · Internet needed</small></div></article>
+</div>
+<div class="compatibility"><div><h3 data-windows-update-heading>Updating Windows to 8.1.4</h3><p data-path-windows-update="8.1.4">Compatible installations with renewed publisher trust can enable beta updates in Path Updater to receive Windows 8.1.4. Commercial Windows update for renewed-trust installations with package signature verified on versions 8.1.1, 8.1.2, 8.1.3. Legacy signing-key installations are excluded; a trusted migration is not currently available.</p></div><a class="repo-link" href="https://github.com/gogeta900/Path-Distribution/releases/tag/windows-v8.1.4">View update &amp; compatibility ↗</a></div>
+</div></section>
 <section class="wrap split" id="updates"><div><div><div class="label">UPDATES</div><h2>What’s new</h2></div>
 <div class="filters" role="group" aria-label="Filter updates"><button data-os="all" aria-pressed="true">All</button><button data-os="android" aria-pressed="false">Android</button><button data-os="windows" aria-pressed="false">Windows</button></div></div>
 <div>
@@ -62,10 +63,10 @@
 <details><summary><small>WINDOWS 8.0.6 &nbsp; · &nbsp; PUBLIC UPDATE</small>Daily Flow</summary><p>This update works with compatible Commercial installations starting at 4.1.0.</p></details>
 </div></section>
 <section class="wrap split" id="privacy"><div><div class="label">PRIVACY</div><h2>Can I use it offline?</h2></div>
-<div><p>Yes. After activating online, you can log a workout, add a meal or check your history without a connection. Your records stay on your device unless you choose to sync or export them.</p><p>Drive sync encrypts your backups. Keep your recovery key somewhere safe so you can get back in on a new device.</p></div></section>
+<div><p>On Windows and Android, you can log a workout, add a meal or check your history offline after activating online. Path Web needs internet to reopen and stores records in your browser. Export backups regularly.</p><p>Drive sync encrypts your backups. Keep your recovery key somewhere safe so you can get back in on a new device.</p></div></section>
 </main>
 <aside hidden id="notice"><div role="status"><small>PATH · JUST NOW</small><strong></strong></div><button aria-label="Dismiss notification">×</button></aside>
 <footer><div class="wrap row"><a class="brand" href="#home"><img src="icon.webp" alt="">PATH</a><a href="#home">Back to top ↑</a></div></footer>
 <dialog aria-label="App preview"><button aria-label="Close preview">×</button><img alt=""></dialog>
-<script src="tour.js?v=orbit2"></script>
+<script src="tour.js?v=layout4"></script>
 </body></html>

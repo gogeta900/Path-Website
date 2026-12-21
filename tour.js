@@ -132,7 +132,7 @@ surface.onkeydown=e=>{
 let noticeTimer;
 const toast=get('notice');
 document.querySelectorAll('.platforms a.cta').forEach(link=>link.addEventListener('click',()=>{
-  const text='Someone’s updating Path for '+(link.href.endsWith('.apk')?'Android':'Windows')+'! ✦';
+  const text=link.href.endsWith('.apk')?'Downloading Path for Android':link.href.endsWith('.zip')?'Downloading Path for Windows':'Opening Path Web';
   get('bubble').textContent=text;toast.querySelector('strong').textContent=text;
   toast.hidden=false;surface.classList.add('notify');focusPhone();
   const b=stage.getBoundingClientRect();
@@ -204,4 +204,11 @@ for(let i=1;i<14;i++){
   slice.className='slice';
   slice.style.transform='translateZ(-'+i+'px)';
   device.prepend(slice);
+}
+
+// Keep the displayed update version in sync with the publisher's compatibility marker.
+const latestWindows=document.querySelector('[data-path-windows-update]')?.dataset.pathWindowsUpdate;
+if(/^\d+\.\d+\.\d+$/.test(latestWindows||'')){
+ document.querySelector('[data-windows-latest]').textContent='Windows '+latestWindows;
+ document.querySelector('[data-windows-update-heading]').textContent='Updating Windows to '+latestWindows;
 }
